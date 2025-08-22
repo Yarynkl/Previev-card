@@ -1,0 +1,106 @@
+/* --- Загальні стилі --- */
+body {
+  background-color: hsl(50, 100%, 80%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+/* --- Стилі карточки --- */
+.card {
+  max-width: 330px;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 7.0);
+}
+
+/* --- Картинка --- */
+.card img {
+  width: 80% !important;   /* або конкретно, наприклад 300px */
+  height: auto !important;
+  display: block;
+  margin: 20px auto; /* по центру */
+  border-radius: 15px;
+}
+
+
+/* --- Контент карточки --- */
+.card-content {
+  padding: 18px;
+}
+
+.card-content h2 {
+  font-size: 0.85rem;
+  color: hsl(212, 27%, 19%);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 0 5px 0;
+}
+
+.card-content h3 {
+  font-size: 1.25rem;
+  color: hsl(0, 0%, 0%);
+  margin: 10px 0;
+}
+
+.card-content p {
+  font-size: 0.95rem;
+  color: hsl(0, 3%, 46%);
+  margin: 5px 0;
+}
+
+.card-content .date {
+  font-style: italic;
+}
+
+.card-content .author {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* --- Кнопка Read More --- */
+.read-more {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 15px;
+  background-color: hsl(228, 45%, 44%);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.read-more:hover {
+  background-color: hsl(228, 70%, 50%);
+}
+
+
+.highlight {
+  background-color: hsl(50, 100%, 50%); /* жовтий фон */
+  color: black; /* колір тексту */
+  padding: 3px 8px; /* внутрішні відступи */
+  border-radius: 5px; /* закруглення країв блоку */
+}
+
+.card-content h2 {
+  margin-bottom: 10px; /* відступ під заголовком */
+}
+
+.card-content .date {
+  margin-top: 5px; /* відступ над датою */
+
+}
+
+.author {
+  color: rgb(2, 2, 2);
+}
+
+
+
+
+
